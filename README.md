@@ -41,5 +41,4 @@ npm start
 - Tailwind CSS
 
 ## License
-
 MIT
